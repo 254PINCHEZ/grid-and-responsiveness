@@ -1,0 +1,83 @@
+body{
+    background-color: white;
+}
+.container{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+     background-color: white;
+     padding: 50px;
+    margin:0;
+    width: 900px; 
+    gap: 10px;
+
+}
+.item1{
+    background-color: blueviolet;
+    grid-column:span 2 ;
+    grid-row: span 1;
+    color:aliceblue;
+    border-radius: 20px;
+    padding: 20px;
+    
+}
+.item2{
+    background-color: darkslategrey;
+    grid-column:span 1;
+    grid-row:  span 1;
+    color: aliceblue;
+    border-radius: 20px;
+    padding: 20px;
+    
+}
+.item3{
+    background-color: white;
+    grid-column:span 1 ;
+    grid-row: span 1;
+    border-radius: 20px;
+    padding: 20px;
+    
+    
+}
+.item4{
+    background-color: darkslategrey;
+    grid-column: 2 /span 2;
+    
+    grid-row: 2 /span 1;
+    border-radius: 20px;
+    padding: 20px;
+    
+    
+
+
+}
+.item5{
+    background-color:darkolivegreen;
+    grid-column: 4 /span 1;
+    grid-row:  1 /span 2;
+    color: aliceblue;
+    border-radius: 20px;
+padding: 20px;
+}
+.container .img{
+    border-radius: 50%;
+}
+@media screen and (max-width:400px){
+     .container{
+        width:100%;
+        background-color:chocolate;
+        display: flex;
+        flex-direction: column;
+        }
+    body{
+        background-color: black;
+    }
+    }
+    /* /Tablet/ */
+@media screen and (min-width:401px) and (max-width:768px){
+    .container{
+        background-color:bisque;
+        display: flex;
+        flex-direction: column;
+
+    }
+}
